@@ -83,7 +83,7 @@ Facilitar o acesso aos EPIs utilizados diariamente (como luvas, máscaras, ócul
   <div align="center">
  Landing Page: O acesso rápido também pode ser feito escaneando o Qr Code a baixo.
     <br>
-  <img border-radius="15px" src="qrCodeLandingPage.png" alt="QrCode Da landing Page do projeto" width="150">
+  <img border-radius="15px" src="qrcode.png" alt="QrCode Da landing Page do projeto" width="150">
   
 </div>
 
