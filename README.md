@@ -20,7 +20,7 @@ Nossa equipe **Vexto EPI** é formada por:
 ---
 
 ## Descrição do Projeto
-A **Vexto EPI's** é uma solução inteligente em formato de *Vending Machine* desenvolvida para a gestão e distribuição de Equipamentos de Proteção Individual (EPIs) em empresas, indústrias e instituições de ensino técnico (como o SENAI). O projeto tem como foco agilizar e facilitar a retirada diária de equipamentos, evitando deslocamentos desnecessários até almoxarifados centrais e garantindo um sistema organizado e seguro.
+A **Vexto EPI's** é uma solução inteligente em formato de *Dispense Safety* desenvolvida para a gestão e distribuição de Equipamentos de Proteção Individual (EPIs) em empresas, indústrias e instituições de ensino técnico (como o SENAI). O projeto tem como foco agilizar e facilitar a retirada diária de equipamentos, evitando deslocamentos desnecessários até almoxarifados centrais e garantindo um sistema organizado e seguro.
 
 O sistema conta com uma arquitetura baseada em IoT, processamento de imagens e gerenciamento de estoque em tempo real.
 
